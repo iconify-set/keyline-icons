@@ -1,0 +1,12 @@
+{
+    "suffixes": {
+        "": "Stroke",
+        "duotone": "Duotone",
+        "fill": "Fill",
+        "sharp-duotone": "Sharp Duotone",
+        "sharp-fill": "Sharp Fill",
+        "sharp": "Sharp",
+        "sharp-two-tone": "Sharp Two Tone",
+        "two-tone": "Two Tone"
+    }
+}
