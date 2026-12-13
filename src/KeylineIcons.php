@@ -3811,6 +3811,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:audio-lines-mid-two-tone */
     case AudioLinesMidTwoTone = 'keyline-icons:audio-lines-mid-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:audio-lines-record */
+    case AudioLinesRecord = 'keyline-icons:audio-lines-record';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:audio-lines-record-duotone */
+    case AudioLinesRecordDuotone = 'keyline-icons:audio-lines-record-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:audio-lines-record-fill */
+    case AudioLinesRecordFill = 'keyline-icons:audio-lines-record-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:audio-lines-record-sharp */
+    case AudioLinesRecordSharp = 'keyline-icons:audio-lines-record-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:audio-lines-record-sharp-duotone */
+    case AudioLinesRecordSharpDuotone = 'keyline-icons:audio-lines-record-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:audio-lines-record-sharp-fill */
+    case AudioLinesRecordSharpFill = 'keyline-icons:audio-lines-record-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:audio-lines-record-sharp-two-tone */
+    case AudioLinesRecordSharpTwoTone = 'keyline-icons:audio-lines-record-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:audio-lines-record-two-tone */
+    case AudioLinesRecordTwoTone = 'keyline-icons:audio-lines-record-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:audio-lines-search */
     case AudioLinesSearch = 'keyline-icons:audio-lines-search';
 
@@ -5745,6 +5769,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:bell-zap-two-tone */
     case BellZapTwoTone = 'keyline-icons:bell-zap-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:bezier-curve */
+    case BezierCurve = 'keyline-icons:bezier-curve';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:bezier-curve-duotone */
+    case BezierCurveDuotone = 'keyline-icons:bezier-curve-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:bezier-curve-fill */
+    case BezierCurveFill = 'keyline-icons:bezier-curve-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:bezier-curve-sharp */
+    case BezierCurveSharp = 'keyline-icons:bezier-curve-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:bezier-curve-sharp-duotone */
+    case BezierCurveSharpDuotone = 'keyline-icons:bezier-curve-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:bezier-curve-sharp-fill */
+    case BezierCurveSharpFill = 'keyline-icons:bezier-curve-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:bezier-curve-sharp-two-tone */
+    case BezierCurveSharpTwoTone = 'keyline-icons:bezier-curve-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:bezier-curve-two-tone */
+    case BezierCurveTwoTone = 'keyline-icons:bezier-curve-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:bike */
     case Bike = 'keyline-icons:bike';
@@ -13651,6 +13699,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:circle-heart-two-tone */
     case CircleHeartTwoTone = 'keyline-icons:circle-heart-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:circle-image */
+    case CircleImage = 'keyline-icons:circle-image';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:circle-image-duotone */
+    case CircleImageDuotone = 'keyline-icons:circle-image-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:circle-image-fill */
+    case CircleImageFill = 'keyline-icons:circle-image-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:circle-image-sharp */
+    case CircleImageSharp = 'keyline-icons:circle-image-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:circle-image-sharp-duotone */
+    case CircleImageSharpDuotone = 'keyline-icons:circle-image-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:circle-image-sharp-fill */
+    case CircleImageSharpFill = 'keyline-icons:circle-image-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:circle-image-sharp-two-tone */
+    case CircleImageSharpTwoTone = 'keyline-icons:circle-image-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:circle-image-two-tone */
+    case CircleImageTwoTone = 'keyline-icons:circle-image-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:circle-indian-rupee */
     case CircleIndianRupee = 'keyline-icons:circle-indian-rupee';
 
@@ -16066,6 +16138,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:clock-x-two-tone */
     case ClockXTwoTone = 'keyline-icons:clock-x-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:clock-z */
+    case ClockZ = 'keyline-icons:clock-z';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:clock-z-duotone */
+    case ClockZDuotone = 'keyline-icons:clock-z-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:clock-z-fill */
+    case ClockZFill = 'keyline-icons:clock-z-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:clock-z-sharp */
+    case ClockZSharp = 'keyline-icons:clock-z-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:clock-z-sharp-duotone */
+    case ClockZSharpDuotone = 'keyline-icons:clock-z-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:clock-z-sharp-fill */
+    case ClockZSharpFill = 'keyline-icons:clock-z-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:clock-z-sharp-two-tone */
+    case ClockZSharpTwoTone = 'keyline-icons:clock-z-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:clock-z-two-tone */
+    case ClockZTwoTone = 'keyline-icons:clock-z-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:clock-zap */
     case ClockZap = 'keyline-icons:clock-zap';
 
@@ -17346,6 +17442,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:coins-fill */
     case CoinsFill = 'keyline-icons:coins-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:coins-plus */
+    case CoinsPlus = 'keyline-icons:coins-plus';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:coins-plus-duotone */
+    case CoinsPlusDuotone = 'keyline-icons:coins-plus-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:coins-plus-fill */
+    case CoinsPlusFill = 'keyline-icons:coins-plus-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:coins-plus-sharp */
+    case CoinsPlusSharp = 'keyline-icons:coins-plus-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:coins-plus-sharp-duotone */
+    case CoinsPlusSharpDuotone = 'keyline-icons:coins-plus-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:coins-plus-sharp-fill */
+    case CoinsPlusSharpFill = 'keyline-icons:coins-plus-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:coins-plus-sharp-two-tone */
+    case CoinsPlusSharpTwoTone = 'keyline-icons:coins-plus-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:coins-plus-two-tone */
+    case CoinsPlusTwoTone = 'keyline-icons:coins-plus-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:coins-sharp */
     case CoinsSharp = 'keyline-icons:coins-sharp';
@@ -20242,6 +20362,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:directions-two-tone */
     case DirectionsTwoTone = 'keyline-icons:directions-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:director-chair */
+    case DirectorChair = 'keyline-icons:director-chair';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:director-chair-duotone */
+    case DirectorChairDuotone = 'keyline-icons:director-chair-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:director-chair-fill */
+    case DirectorChairFill = 'keyline-icons:director-chair-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:director-chair-sharp */
+    case DirectorChairSharp = 'keyline-icons:director-chair-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:director-chair-sharp-duotone */
+    case DirectorChairSharpDuotone = 'keyline-icons:director-chair-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:director-chair-sharp-fill */
+    case DirectorChairSharpFill = 'keyline-icons:director-chair-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:director-chair-sharp-two-tone */
+    case DirectorChairSharpTwoTone = 'keyline-icons:director-chair-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:director-chair-two-tone */
+    case DirectorChairTwoTone = 'keyline-icons:director-chair-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:disc */
     case Disc = 'keyline-icons:disc';
 
@@ -22453,6 +22597,54 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file */
     case File = 'keyline-icons:file';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-aac */
+    case FileAac = 'keyline-icons:file-aac';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-aac-duotone */
+    case FileAacDuotone = 'keyline-icons:file-aac-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-aac-fill */
+    case FileAacFill = 'keyline-icons:file-aac-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-aac-sharp */
+    case FileAacSharp = 'keyline-icons:file-aac-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-aac-sharp-duotone */
+    case FileAacSharpDuotone = 'keyline-icons:file-aac-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-aac-sharp-fill */
+    case FileAacSharpFill = 'keyline-icons:file-aac-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-aac-sharp-two-tone */
+    case FileAacSharpTwoTone = 'keyline-icons:file-aac-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-aac-two-tone */
+    case FileAacTwoTone = 'keyline-icons:file-aac-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ai */
+    case FileAi = 'keyline-icons:file-ai';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ai-duotone */
+    case FileAiDuotone = 'keyline-icons:file-ai-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ai-fill */
+    case FileAiFill = 'keyline-icons:file-ai-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ai-sharp */
+    case FileAiSharp = 'keyline-icons:file-ai-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ai-sharp-duotone */
+    case FileAiSharpDuotone = 'keyline-icons:file-ai-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ai-sharp-fill */
+    case FileAiSharpFill = 'keyline-icons:file-ai-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ai-sharp-two-tone */
+    case FileAiSharpTwoTone = 'keyline-icons:file-ai-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ai-two-tone */
+    case FileAiTwoTone = 'keyline-icons:file-ai-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-alert */
     case FileAlert = 'keyline-icons:file-alert';
 
@@ -22597,6 +22789,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-audio-two-tone */
     case FileAudioTwoTone = 'keyline-icons:file-audio-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-bmp */
+    case FileBmp = 'keyline-icons:file-bmp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-bmp-duotone */
+    case FileBmpDuotone = 'keyline-icons:file-bmp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-bmp-fill */
+    case FileBmpFill = 'keyline-icons:file-bmp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-bmp-sharp */
+    case FileBmpSharp = 'keyline-icons:file-bmp-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-bmp-sharp-duotone */
+    case FileBmpSharpDuotone = 'keyline-icons:file-bmp-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-bmp-sharp-fill */
+    case FileBmpSharpFill = 'keyline-icons:file-bmp-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-bmp-sharp-two-tone */
+    case FileBmpSharpTwoTone = 'keyline-icons:file-bmp-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-bmp-two-tone */
+    case FileBmpTwoTone = 'keyline-icons:file-bmp-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-chart-column */
     case FileChartColumn = 'keyline-icons:file-chart-column';
 
@@ -22693,6 +22909,78 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-cog-two-tone */
     case FileCogTwoTone = 'keyline-icons:file-cog-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-cs */
+    case FileCs = 'keyline-icons:file-cs';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-cs-duotone */
+    case FileCsDuotone = 'keyline-icons:file-cs-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-cs-fill */
+    case FileCsFill = 'keyline-icons:file-cs-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-cs-sharp */
+    case FileCsSharp = 'keyline-icons:file-cs-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-cs-sharp-duotone */
+    case FileCsSharpDuotone = 'keyline-icons:file-cs-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-cs-sharp-fill */
+    case FileCsSharpFill = 'keyline-icons:file-cs-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-cs-sharp-two-tone */
+    case FileCsSharpTwoTone = 'keyline-icons:file-cs-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-cs-two-tone */
+    case FileCsTwoTone = 'keyline-icons:file-cs-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-css */
+    case FileCss = 'keyline-icons:file-css';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-css-duotone */
+    case FileCssDuotone = 'keyline-icons:file-css-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-css-fill */
+    case FileCssFill = 'keyline-icons:file-css-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-css-sharp */
+    case FileCssSharp = 'keyline-icons:file-css-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-css-sharp-duotone */
+    case FileCssSharpDuotone = 'keyline-icons:file-css-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-css-sharp-fill */
+    case FileCssSharpFill = 'keyline-icons:file-css-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-css-sharp-two-tone */
+    case FileCssSharpTwoTone = 'keyline-icons:file-css-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-css-two-tone */
+    case FileCssTwoTone = 'keyline-icons:file-css-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-csv */
+    case FileCsv = 'keyline-icons:file-csv';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-csv-duotone */
+    case FileCsvDuotone = 'keyline-icons:file-csv-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-csv-fill */
+    case FileCsvFill = 'keyline-icons:file-csv-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-csv-sharp */
+    case FileCsvSharp = 'keyline-icons:file-csv-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-csv-sharp-duotone */
+    case FileCsvSharpDuotone = 'keyline-icons:file-csv-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-csv-sharp-fill */
+    case FileCsvSharpFill = 'keyline-icons:file-csv-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-csv-sharp-two-tone */
+    case FileCsvSharpTwoTone = 'keyline-icons:file-csv-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-csv-two-tone */
+    case FileCsvTwoTone = 'keyline-icons:file-csv-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-diff */
     case FileDiff = 'keyline-icons:file-diff';
 
@@ -22717,11 +23005,131 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-diff-two-tone */
     case FileDiffTwoTone = 'keyline-icons:file-diff-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-doc */
+    case FileDoc = 'keyline-icons:file-doc';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-doc-duotone */
+    case FileDocDuotone = 'keyline-icons:file-doc-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-doc-fill */
+    case FileDocFill = 'keyline-icons:file-doc-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-doc-sharp */
+    case FileDocSharp = 'keyline-icons:file-doc-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-doc-sharp-duotone */
+    case FileDocSharpDuotone = 'keyline-icons:file-doc-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-doc-sharp-fill */
+    case FileDocSharpFill = 'keyline-icons:file-doc-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-doc-sharp-two-tone */
+    case FileDocSharpTwoTone = 'keyline-icons:file-doc-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-doc-two-tone */
+    case FileDocTwoTone = 'keyline-icons:file-doc-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-duotone */
     case FileDuotone = 'keyline-icons:file-duotone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-exe */
+    case FileExe = 'keyline-icons:file-exe';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-exe-duotone */
+    case FileExeDuotone = 'keyline-icons:file-exe-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-exe-fill */
+    case FileExeFill = 'keyline-icons:file-exe-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-exe-sharp */
+    case FileExeSharp = 'keyline-icons:file-exe-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-exe-sharp-duotone */
+    case FileExeSharpDuotone = 'keyline-icons:file-exe-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-exe-sharp-fill */
+    case FileExeSharpFill = 'keyline-icons:file-exe-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-exe-sharp-two-tone */
+    case FileExeSharpTwoTone = 'keyline-icons:file-exe-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-exe-two-tone */
+    case FileExeTwoTone = 'keyline-icons:file-exe-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-fill */
     case FileFill = 'keyline-icons:file-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-gif */
+    case FileGif = 'keyline-icons:file-gif';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-gif-duotone */
+    case FileGifDuotone = 'keyline-icons:file-gif-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-gif-fill */
+    case FileGifFill = 'keyline-icons:file-gif-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-gif-sharp */
+    case FileGifSharp = 'keyline-icons:file-gif-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-gif-sharp-duotone */
+    case FileGifSharpDuotone = 'keyline-icons:file-gif-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-gif-sharp-fill */
+    case FileGifSharpFill = 'keyline-icons:file-gif-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-gif-sharp-two-tone */
+    case FileGifSharpTwoTone = 'keyline-icons:file-gif-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-gif-two-tone */
+    case FileGifTwoTone = 'keyline-icons:file-gif-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-heic */
+    case FileHeic = 'keyline-icons:file-heic';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-heic-duotone */
+    case FileHeicDuotone = 'keyline-icons:file-heic-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-heic-fill */
+    case FileHeicFill = 'keyline-icons:file-heic-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-heic-sharp */
+    case FileHeicSharp = 'keyline-icons:file-heic-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-heic-sharp-duotone */
+    case FileHeicSharpDuotone = 'keyline-icons:file-heic-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-heic-sharp-fill */
+    case FileHeicSharpFill = 'keyline-icons:file-heic-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-heic-sharp-two-tone */
+    case FileHeicSharpTwoTone = 'keyline-icons:file-heic-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-heic-two-tone */
+    case FileHeicTwoTone = 'keyline-icons:file-heic-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-html */
+    case FileHtml = 'keyline-icons:file-html';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-html-duotone */
+    case FileHtmlDuotone = 'keyline-icons:file-html-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-html-fill */
+    case FileHtmlFill = 'keyline-icons:file-html-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-html-sharp */
+    case FileHtmlSharp = 'keyline-icons:file-html-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-html-sharp-duotone */
+    case FileHtmlSharpDuotone = 'keyline-icons:file-html-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-html-sharp-fill */
+    case FileHtmlSharpFill = 'keyline-icons:file-html-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-html-sharp-two-tone */
+    case FileHtmlSharpTwoTone = 'keyline-icons:file-html-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-html-two-tone */
+    case FileHtmlTwoTone = 'keyline-icons:file-html-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-image */
     case FileImage = 'keyline-icons:file-image';
@@ -22747,6 +23155,150 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-image-two-tone */
     case FileImageTwoTone = 'keyline-icons:file-image-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-java */
+    case FileJava = 'keyline-icons:file-java';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-java-duotone */
+    case FileJavaDuotone = 'keyline-icons:file-java-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-java-fill */
+    case FileJavaFill = 'keyline-icons:file-java-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-java-sharp */
+    case FileJavaSharp = 'keyline-icons:file-java-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-java-sharp-duotone */
+    case FileJavaSharpDuotone = 'keyline-icons:file-java-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-java-sharp-fill */
+    case FileJavaSharpFill = 'keyline-icons:file-java-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-java-sharp-two-tone */
+    case FileJavaSharpTwoTone = 'keyline-icons:file-java-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-java-two-tone */
+    case FileJavaTwoTone = 'keyline-icons:file-java-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jpg */
+    case FileJpg = 'keyline-icons:file-jpg';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jpg-duotone */
+    case FileJpgDuotone = 'keyline-icons:file-jpg-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jpg-fill */
+    case FileJpgFill = 'keyline-icons:file-jpg-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jpg-sharp */
+    case FileJpgSharp = 'keyline-icons:file-jpg-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jpg-sharp-duotone */
+    case FileJpgSharpDuotone = 'keyline-icons:file-jpg-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jpg-sharp-fill */
+    case FileJpgSharpFill = 'keyline-icons:file-jpg-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jpg-sharp-two-tone */
+    case FileJpgSharpTwoTone = 'keyline-icons:file-jpg-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jpg-two-tone */
+    case FileJpgTwoTone = 'keyline-icons:file-jpg-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-js */
+    case FileJs = 'keyline-icons:file-js';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-js-duotone */
+    case FileJsDuotone = 'keyline-icons:file-js-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-js-fill */
+    case FileJsFill = 'keyline-icons:file-js-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-js-sharp */
+    case FileJsSharp = 'keyline-icons:file-js-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-js-sharp-duotone */
+    case FileJsSharpDuotone = 'keyline-icons:file-js-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-js-sharp-fill */
+    case FileJsSharpFill = 'keyline-icons:file-js-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-js-sharp-two-tone */
+    case FileJsSharpTwoTone = 'keyline-icons:file-js-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-js-two-tone */
+    case FileJsTwoTone = 'keyline-icons:file-js-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-json */
+    case FileJson = 'keyline-icons:file-json';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-json-duotone */
+    case FileJsonDuotone = 'keyline-icons:file-json-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-json-fill */
+    case FileJsonFill = 'keyline-icons:file-json-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-json-sharp */
+    case FileJsonSharp = 'keyline-icons:file-json-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-json-sharp-duotone */
+    case FileJsonSharpDuotone = 'keyline-icons:file-json-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-json-sharp-fill */
+    case FileJsonSharpFill = 'keyline-icons:file-json-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-json-sharp-two-tone */
+    case FileJsonSharpTwoTone = 'keyline-icons:file-json-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-json-two-tone */
+    case FileJsonTwoTone = 'keyline-icons:file-json-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jsx */
+    case FileJsx = 'keyline-icons:file-jsx';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jsx-duotone */
+    case FileJsxDuotone = 'keyline-icons:file-jsx-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jsx-fill */
+    case FileJsxFill = 'keyline-icons:file-jsx-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jsx-sharp */
+    case FileJsxSharp = 'keyline-icons:file-jsx-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jsx-sharp-duotone */
+    case FileJsxSharpDuotone = 'keyline-icons:file-jsx-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jsx-sharp-fill */
+    case FileJsxSharpFill = 'keyline-icons:file-jsx-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jsx-sharp-two-tone */
+    case FileJsxSharpTwoTone = 'keyline-icons:file-jsx-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-jsx-two-tone */
+    case FileJsxTwoTone = 'keyline-icons:file-jsx-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-key */
+    case FileKey = 'keyline-icons:file-key';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-key-duotone */
+    case FileKeyDuotone = 'keyline-icons:file-key-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-key-fill */
+    case FileKeyFill = 'keyline-icons:file-key-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-key-sharp */
+    case FileKeySharp = 'keyline-icons:file-key-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-key-sharp-duotone */
+    case FileKeySharpDuotone = 'keyline-icons:file-key-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-key-sharp-fill */
+    case FileKeySharpFill = 'keyline-icons:file-key-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-key-sharp-two-tone */
+    case FileKeySharpTwoTone = 'keyline-icons:file-key-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-key-two-tone */
+    case FileKeyTwoTone = 'keyline-icons:file-key-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-lock */
     case FileLock = 'keyline-icons:file-lock';
 
@@ -22770,6 +23322,78 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-lock-two-tone */
     case FileLockTwoTone = 'keyline-icons:file-lock-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-m4p */
+    case FileM4p = 'keyline-icons:file-m4p';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-m4p-duotone */
+    case FileM4pDuotone = 'keyline-icons:file-m4p-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-m4p-fill */
+    case FileM4pFill = 'keyline-icons:file-m4p-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-m4p-sharp */
+    case FileM4pSharp = 'keyline-icons:file-m4p-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-m4p-sharp-duotone */
+    case FileM4pSharpDuotone = 'keyline-icons:file-m4p-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-m4p-sharp-fill */
+    case FileM4pSharpFill = 'keyline-icons:file-m4p-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-m4p-sharp-two-tone */
+    case FileM4pSharpTwoTone = 'keyline-icons:file-m4p-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-m4p-two-tone */
+    case FileM4pTwoTone = 'keyline-icons:file-m4p-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-md */
+    case FileMd = 'keyline-icons:file-md';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-md-duotone */
+    case FileMdDuotone = 'keyline-icons:file-md-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-md-fill */
+    case FileMdFill = 'keyline-icons:file-md-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-md-sharp */
+    case FileMdSharp = 'keyline-icons:file-md-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-md-sharp-duotone */
+    case FileMdSharpDuotone = 'keyline-icons:file-md-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-md-sharp-fill */
+    case FileMdSharpFill = 'keyline-icons:file-md-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-md-sharp-two-tone */
+    case FileMdSharpTwoTone = 'keyline-icons:file-md-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-md-two-tone */
+    case FileMdTwoTone = 'keyline-icons:file-md-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mdx */
+    case FileMdx = 'keyline-icons:file-mdx';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mdx-duotone */
+    case FileMdxDuotone = 'keyline-icons:file-mdx-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mdx-fill */
+    case FileMdxFill = 'keyline-icons:file-mdx-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mdx-sharp */
+    case FileMdxSharp = 'keyline-icons:file-mdx-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mdx-sharp-duotone */
+    case FileMdxSharpDuotone = 'keyline-icons:file-mdx-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mdx-sharp-fill */
+    case FileMdxSharpFill = 'keyline-icons:file-mdx-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mdx-sharp-two-tone */
+    case FileMdxSharpTwoTone = 'keyline-icons:file-mdx-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mdx-two-tone */
+    case FileMdxTwoTone = 'keyline-icons:file-mdx-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-minus */
     case FileMinus = 'keyline-icons:file-minus';
@@ -22795,6 +23419,78 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-minus-two-tone */
     case FileMinusTwoTone = 'keyline-icons:file-minus-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mov */
+    case FileMov = 'keyline-icons:file-mov';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mov-duotone */
+    case FileMovDuotone = 'keyline-icons:file-mov-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mov-fill */
+    case FileMovFill = 'keyline-icons:file-mov-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mov-sharp */
+    case FileMovSharp = 'keyline-icons:file-mov-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mov-sharp-duotone */
+    case FileMovSharpDuotone = 'keyline-icons:file-mov-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mov-sharp-fill */
+    case FileMovSharpFill = 'keyline-icons:file-mov-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mov-sharp-two-tone */
+    case FileMovSharpTwoTone = 'keyline-icons:file-mov-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mov-two-tone */
+    case FileMovTwoTone = 'keyline-icons:file-mov-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp3 */
+    case FileMp3 = 'keyline-icons:file-mp3';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp3-duotone */
+    case FileMp3Duotone = 'keyline-icons:file-mp3-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp3-fill */
+    case FileMp3Fill = 'keyline-icons:file-mp3-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp3-sharp */
+    case FileMp3Sharp = 'keyline-icons:file-mp3-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp3-sharp-duotone */
+    case FileMp3SharpDuotone = 'keyline-icons:file-mp3-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp3-sharp-fill */
+    case FileMp3SharpFill = 'keyline-icons:file-mp3-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp3-sharp-two-tone */
+    case FileMp3SharpTwoTone = 'keyline-icons:file-mp3-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp3-two-tone */
+    case FileMp3TwoTone = 'keyline-icons:file-mp3-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp4 */
+    case FileMp4 = 'keyline-icons:file-mp4';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp4-duotone */
+    case FileMp4Duotone = 'keyline-icons:file-mp4-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp4-fill */
+    case FileMp4Fill = 'keyline-icons:file-mp4-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp4-sharp */
+    case FileMp4Sharp = 'keyline-icons:file-mp4-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp4-sharp-duotone */
+    case FileMp4SharpDuotone = 'keyline-icons:file-mp4-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp4-sharp-fill */
+    case FileMp4SharpFill = 'keyline-icons:file-mp4-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp4-sharp-two-tone */
+    case FileMp4SharpTwoTone = 'keyline-icons:file-mp4-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-mp4-two-tone */
+    case FileMp4TwoTone = 'keyline-icons:file-mp4-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-off */
     case FileOff = 'keyline-icons:file-off';
 
@@ -22818,6 +23514,102 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-off-two-tone */
     case FileOffTwoTone = 'keyline-icons:file-off-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-otf */
+    case FileOtf = 'keyline-icons:file-otf';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-otf-duotone */
+    case FileOtfDuotone = 'keyline-icons:file-otf-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-otf-fill */
+    case FileOtfFill = 'keyline-icons:file-otf-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-otf-sharp */
+    case FileOtfSharp = 'keyline-icons:file-otf-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-otf-sharp-duotone */
+    case FileOtfSharpDuotone = 'keyline-icons:file-otf-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-otf-sharp-fill */
+    case FileOtfSharpFill = 'keyline-icons:file-otf-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-otf-sharp-two-tone */
+    case FileOtfSharpTwoTone = 'keyline-icons:file-otf-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-otf-two-tone */
+    case FileOtfTwoTone = 'keyline-icons:file-otf-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pdf */
+    case FilePdf = 'keyline-icons:file-pdf';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pdf-duotone */
+    case FilePdfDuotone = 'keyline-icons:file-pdf-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pdf-fill */
+    case FilePdfFill = 'keyline-icons:file-pdf-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pdf-sharp */
+    case FilePdfSharp = 'keyline-icons:file-pdf-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pdf-sharp-duotone */
+    case FilePdfSharpDuotone = 'keyline-icons:file-pdf-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pdf-sharp-fill */
+    case FilePdfSharpFill = 'keyline-icons:file-pdf-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pdf-sharp-two-tone */
+    case FilePdfSharpTwoTone = 'keyline-icons:file-pdf-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pdf-two-tone */
+    case FilePdfTwoTone = 'keyline-icons:file-pdf-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pen */
+    case FilePen = 'keyline-icons:file-pen';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pen-duotone */
+    case FilePenDuotone = 'keyline-icons:file-pen-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pen-fill */
+    case FilePenFill = 'keyline-icons:file-pen-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pen-sharp */
+    case FilePenSharp = 'keyline-icons:file-pen-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pen-sharp-duotone */
+    case FilePenSharpDuotone = 'keyline-icons:file-pen-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pen-sharp-fill */
+    case FilePenSharpFill = 'keyline-icons:file-pen-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pen-sharp-two-tone */
+    case FilePenSharpTwoTone = 'keyline-icons:file-pen-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-pen-two-tone */
+    case FilePenTwoTone = 'keyline-icons:file-pen-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-php */
+    case FilePhp = 'keyline-icons:file-php';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-php-duotone */
+    case FilePhpDuotone = 'keyline-icons:file-php-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-php-fill */
+    case FilePhpFill = 'keyline-icons:file-php-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-php-sharp */
+    case FilePhpSharp = 'keyline-icons:file-php-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-php-sharp-duotone */
+    case FilePhpSharpDuotone = 'keyline-icons:file-php-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-php-sharp-fill */
+    case FilePhpSharpFill = 'keyline-icons:file-php-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-php-sharp-two-tone */
+    case FilePhpSharpTwoTone = 'keyline-icons:file-php-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-php-two-tone */
+    case FilePhpTwoTone = 'keyline-icons:file-php-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-plus */
     case FilePlus = 'keyline-icons:file-plus';
@@ -22843,6 +23635,102 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-plus-two-tone */
     case FilePlusTwoTone = 'keyline-icons:file-plus-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-png */
+    case FilePng = 'keyline-icons:file-png';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-png-duotone */
+    case FilePngDuotone = 'keyline-icons:file-png-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-png-fill */
+    case FilePngFill = 'keyline-icons:file-png-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-png-sharp */
+    case FilePngSharp = 'keyline-icons:file-png-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-png-sharp-duotone */
+    case FilePngSharpDuotone = 'keyline-icons:file-png-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-png-sharp-fill */
+    case FilePngSharpFill = 'keyline-icons:file-png-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-png-sharp-two-tone */
+    case FilePngSharpTwoTone = 'keyline-icons:file-png-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-png-two-tone */
+    case FilePngTwoTone = 'keyline-icons:file-png-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ppt */
+    case FilePpt = 'keyline-icons:file-ppt';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ppt-duotone */
+    case FilePptDuotone = 'keyline-icons:file-ppt-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ppt-fill */
+    case FilePptFill = 'keyline-icons:file-ppt-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ppt-sharp */
+    case FilePptSharp = 'keyline-icons:file-ppt-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ppt-sharp-duotone */
+    case FilePptSharpDuotone = 'keyline-icons:file-ppt-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ppt-sharp-fill */
+    case FilePptSharpFill = 'keyline-icons:file-ppt-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ppt-sharp-two-tone */
+    case FilePptSharpTwoTone = 'keyline-icons:file-ppt-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ppt-two-tone */
+    case FilePptTwoTone = 'keyline-icons:file-ppt-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-psd */
+    case FilePsd = 'keyline-icons:file-psd';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-psd-duotone */
+    case FilePsdDuotone = 'keyline-icons:file-psd-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-psd-fill */
+    case FilePsdFill = 'keyline-icons:file-psd-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-psd-sharp */
+    case FilePsdSharp = 'keyline-icons:file-psd-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-psd-sharp-duotone */
+    case FilePsdSharpDuotone = 'keyline-icons:file-psd-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-psd-sharp-fill */
+    case FilePsdSharpFill = 'keyline-icons:file-psd-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-psd-sharp-two-tone */
+    case FilePsdSharpTwoTone = 'keyline-icons:file-psd-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-psd-two-tone */
+    case FilePsdTwoTone = 'keyline-icons:file-psd-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-py */
+    case FilePy = 'keyline-icons:file-py';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-py-duotone */
+    case FilePyDuotone = 'keyline-icons:file-py-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-py-fill */
+    case FilePyFill = 'keyline-icons:file-py-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-py-sharp */
+    case FilePySharp = 'keyline-icons:file-py-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-py-sharp-duotone */
+    case FilePySharpDuotone = 'keyline-icons:file-py-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-py-sharp-fill */
+    case FilePySharpFill = 'keyline-icons:file-py-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-py-sharp-two-tone */
+    case FilePySharpTwoTone = 'keyline-icons:file-py-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-py-two-tone */
+    case FilePyTwoTone = 'keyline-icons:file-py-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-question */
     case FileQuestion = 'keyline-icons:file-question';
 
@@ -22867,6 +23755,54 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-question-two-tone */
     case FileQuestionTwoTone = 'keyline-icons:file-question-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-raw */
+    case FileRaw = 'keyline-icons:file-raw';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-raw-duotone */
+    case FileRawDuotone = 'keyline-icons:file-raw-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-raw-fill */
+    case FileRawFill = 'keyline-icons:file-raw-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-raw-sharp */
+    case FileRawSharp = 'keyline-icons:file-raw-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-raw-sharp-duotone */
+    case FileRawSharpDuotone = 'keyline-icons:file-raw-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-raw-sharp-fill */
+    case FileRawSharpFill = 'keyline-icons:file-raw-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-raw-sharp-two-tone */
+    case FileRawSharpTwoTone = 'keyline-icons:file-raw-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-raw-two-tone */
+    case FileRawTwoTone = 'keyline-icons:file-raw-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-rb */
+    case FileRb = 'keyline-icons:file-rb';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-rb-duotone */
+    case FileRbDuotone = 'keyline-icons:file-rb-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-rb-fill */
+    case FileRbFill = 'keyline-icons:file-rb-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-rb-sharp */
+    case FileRbSharp = 'keyline-icons:file-rb-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-rb-sharp-duotone */
+    case FileRbSharpDuotone = 'keyline-icons:file-rb-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-rb-sharp-fill */
+    case FileRbSharpFill = 'keyline-icons:file-rb-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-rb-sharp-two-tone */
+    case FileRbSharpTwoTone = 'keyline-icons:file-rb-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-rb-two-tone */
+    case FileRbTwoTone = 'keyline-icons:file-rb-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-search */
     case FileSearch = 'keyline-icons:file-search';
 
@@ -22890,6 +23826,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-search-two-tone */
     case FileSearchTwoTone = 'keyline-icons:file-search-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sh */
+    case FileSh = 'keyline-icons:file-sh';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sh-duotone */
+    case FileShDuotone = 'keyline-icons:file-sh-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sh-fill */
+    case FileShFill = 'keyline-icons:file-sh-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sh-sharp */
+    case FileShSharp = 'keyline-icons:file-sh-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sh-sharp-duotone */
+    case FileShSharpDuotone = 'keyline-icons:file-sh-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sh-sharp-fill */
+    case FileShSharpFill = 'keyline-icons:file-sh-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sh-sharp-two-tone */
+    case FileShSharpTwoTone = 'keyline-icons:file-sh-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sh-two-tone */
+    case FileShTwoTone = 'keyline-icons:file-sh-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sharp */
     case FileSharp = 'keyline-icons:file-sharp';
@@ -22975,6 +23935,54 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-spreadsheet-two-tone */
     case FileSpreadsheetTwoTone = 'keyline-icons:file-spreadsheet-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sql */
+    case FileSql = 'keyline-icons:file-sql';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sql-duotone */
+    case FileSqlDuotone = 'keyline-icons:file-sql-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sql-fill */
+    case FileSqlFill = 'keyline-icons:file-sql-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sql-sharp */
+    case FileSqlSharp = 'keyline-icons:file-sql-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sql-sharp-duotone */
+    case FileSqlSharpDuotone = 'keyline-icons:file-sql-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sql-sharp-fill */
+    case FileSqlSharpFill = 'keyline-icons:file-sql-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sql-sharp-two-tone */
+    case FileSqlSharpTwoTone = 'keyline-icons:file-sql-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-sql-two-tone */
+    case FileSqlTwoTone = 'keyline-icons:file-sql-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-svg */
+    case FileSvg = 'keyline-icons:file-svg';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-svg-duotone */
+    case FileSvgDuotone = 'keyline-icons:file-svg-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-svg-fill */
+    case FileSvgFill = 'keyline-icons:file-svg-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-svg-sharp */
+    case FileSvgSharp = 'keyline-icons:file-svg-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-svg-sharp-duotone */
+    case FileSvgSharpDuotone = 'keyline-icons:file-svg-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-svg-sharp-fill */
+    case FileSvgSharpFill = 'keyline-icons:file-svg-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-svg-sharp-two-tone */
+    case FileSvgSharpTwoTone = 'keyline-icons:file-svg-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-svg-two-tone */
+    case FileSvgTwoTone = 'keyline-icons:file-svg-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-terminal */
     case FileTerminal = 'keyline-icons:file-terminal';
 
@@ -23023,8 +24031,104 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-text-two-tone */
     case FileTextTwoTone = 'keyline-icons:file-text-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tiff */
+    case FileTiff = 'keyline-icons:file-tiff';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tiff-duotone */
+    case FileTiffDuotone = 'keyline-icons:file-tiff-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tiff-fill */
+    case FileTiffFill = 'keyline-icons:file-tiff-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tiff-sharp */
+    case FileTiffSharp = 'keyline-icons:file-tiff-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tiff-sharp-duotone */
+    case FileTiffSharpDuotone = 'keyline-icons:file-tiff-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tiff-sharp-fill */
+    case FileTiffSharpFill = 'keyline-icons:file-tiff-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tiff-sharp-two-tone */
+    case FileTiffSharpTwoTone = 'keyline-icons:file-tiff-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tiff-two-tone */
+    case FileTiffTwoTone = 'keyline-icons:file-tiff-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tsx */
+    case FileTsx = 'keyline-icons:file-tsx';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tsx-duotone */
+    case FileTsxDuotone = 'keyline-icons:file-tsx-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tsx-fill */
+    case FileTsxFill = 'keyline-icons:file-tsx-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tsx-sharp */
+    case FileTsxSharp = 'keyline-icons:file-tsx-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tsx-sharp-duotone */
+    case FileTsxSharpDuotone = 'keyline-icons:file-tsx-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tsx-sharp-fill */
+    case FileTsxSharpFill = 'keyline-icons:file-tsx-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tsx-sharp-two-tone */
+    case FileTsxSharpTwoTone = 'keyline-icons:file-tsx-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-tsx-two-tone */
+    case FileTsxTwoTone = 'keyline-icons:file-tsx-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ttf */
+    case FileTtf = 'keyline-icons:file-ttf';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ttf-duotone */
+    case FileTtfDuotone = 'keyline-icons:file-ttf-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ttf-fill */
+    case FileTtfFill = 'keyline-icons:file-ttf-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ttf-sharp */
+    case FileTtfSharp = 'keyline-icons:file-ttf-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ttf-sharp-duotone */
+    case FileTtfSharpDuotone = 'keyline-icons:file-ttf-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ttf-sharp-fill */
+    case FileTtfSharpFill = 'keyline-icons:file-ttf-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ttf-sharp-two-tone */
+    case FileTtfSharpTwoTone = 'keyline-icons:file-ttf-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-ttf-two-tone */
+    case FileTtfTwoTone = 'keyline-icons:file-ttf-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-two-tone */
     case FileTwoTone = 'keyline-icons:file-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-txt */
+    case FileTxt = 'keyline-icons:file-txt';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-txt-duotone */
+    case FileTxtDuotone = 'keyline-icons:file-txt-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-txt-fill */
+    case FileTxtFill = 'keyline-icons:file-txt-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-txt-sharp */
+    case FileTxtSharp = 'keyline-icons:file-txt-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-txt-sharp-duotone */
+    case FileTxtSharpDuotone = 'keyline-icons:file-txt-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-txt-sharp-fill */
+    case FileTxtSharpFill = 'keyline-icons:file-txt-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-txt-sharp-two-tone */
+    case FileTxtSharpTwoTone = 'keyline-icons:file-txt-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-txt-two-tone */
+    case FileTxtTwoTone = 'keyline-icons:file-txt-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-type */
     case FileType = 'keyline-icons:file-type';
@@ -23098,6 +24202,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-video-two-tone */
     case FileVideoTwoTone = 'keyline-icons:file-video-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-wav */
+    case FileWav = 'keyline-icons:file-wav';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-wav-duotone */
+    case FileWavDuotone = 'keyline-icons:file-wav-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-wav-fill */
+    case FileWavFill = 'keyline-icons:file-wav-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-wav-sharp */
+    case FileWavSharp = 'keyline-icons:file-wav-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-wav-sharp-duotone */
+    case FileWavSharpDuotone = 'keyline-icons:file-wav-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-wav-sharp-fill */
+    case FileWavSharpFill = 'keyline-icons:file-wav-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-wav-sharp-two-tone */
+    case FileWavSharpTwoTone = 'keyline-icons:file-wav-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-wav-two-tone */
+    case FileWavTwoTone = 'keyline-icons:file-wav-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-x */
     case FileX = 'keyline-icons:file-x';
 
@@ -23121,6 +24249,78 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-x-two-tone */
     case FileXTwoTone = 'keyline-icons:file-x-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xls */
+    case FileXls = 'keyline-icons:file-xls';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xls-duotone */
+    case FileXlsDuotone = 'keyline-icons:file-xls-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xls-fill */
+    case FileXlsFill = 'keyline-icons:file-xls-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xls-sharp */
+    case FileXlsSharp = 'keyline-icons:file-xls-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xls-sharp-duotone */
+    case FileXlsSharpDuotone = 'keyline-icons:file-xls-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xls-sharp-fill */
+    case FileXlsSharpFill = 'keyline-icons:file-xls-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xls-sharp-two-tone */
+    case FileXlsSharpTwoTone = 'keyline-icons:file-xls-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xls-two-tone */
+    case FileXlsTwoTone = 'keyline-icons:file-xls-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xml */
+    case FileXml = 'keyline-icons:file-xml';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xml-duotone */
+    case FileXmlDuotone = 'keyline-icons:file-xml-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xml-fill */
+    case FileXmlFill = 'keyline-icons:file-xml-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xml-sharp */
+    case FileXmlSharp = 'keyline-icons:file-xml-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xml-sharp-duotone */
+    case FileXmlSharpDuotone = 'keyline-icons:file-xml-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xml-sharp-fill */
+    case FileXmlSharpFill = 'keyline-icons:file-xml-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xml-sharp-two-tone */
+    case FileXmlSharpTwoTone = 'keyline-icons:file-xml-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-xml-two-tone */
+    case FileXmlTwoTone = 'keyline-icons:file-xml-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-yml */
+    case FileYml = 'keyline-icons:file-yml';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-yml-duotone */
+    case FileYmlDuotone = 'keyline-icons:file-yml-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-yml-fill */
+    case FileYmlFill = 'keyline-icons:file-yml-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-yml-sharp */
+    case FileYmlSharp = 'keyline-icons:file-yml-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-yml-sharp-duotone */
+    case FileYmlSharpDuotone = 'keyline-icons:file-yml-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-yml-sharp-fill */
+    case FileYmlSharpFill = 'keyline-icons:file-yml-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-yml-sharp-two-tone */
+    case FileYmlSharpTwoTone = 'keyline-icons:file-yml-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-yml-two-tone */
+    case FileYmlTwoTone = 'keyline-icons:file-yml-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:file-zap */
     case FileZap = 'keyline-icons:file-zap';
@@ -23746,6 +24946,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:flame-two-tone */
     case FlameTwoTone = 'keyline-icons:flame-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:flashcards */
+    case Flashcards = 'keyline-icons:flashcards';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:flashcards-duotone */
+    case FlashcardsDuotone = 'keyline-icons:flashcards-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:flashcards-fill */
+    case FlashcardsFill = 'keyline-icons:flashcards-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:flashcards-sharp */
+    case FlashcardsSharp = 'keyline-icons:flashcards-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:flashcards-sharp-duotone */
+    case FlashcardsSharpDuotone = 'keyline-icons:flashcards-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:flashcards-sharp-fill */
+    case FlashcardsSharpFill = 'keyline-icons:flashcards-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:flashcards-sharp-two-tone */
+    case FlashcardsSharpTwoTone = 'keyline-icons:flashcards-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:flashcards-two-tone */
+    case FlashcardsTwoTone = 'keyline-icons:flashcards-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:flashlight */
     case Flashlight = 'keyline-icons:flashlight';
 
@@ -24331,6 +25555,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:focus-fill */
     case FocusFill = 'keyline-icons:focus-fill';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:focus-lock */
+    case FocusLock = 'keyline-icons:focus-lock';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:focus-lock-duotone */
+    case FocusLockDuotone = 'keyline-icons:focus-lock-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:focus-lock-fill */
+    case FocusLockFill = 'keyline-icons:focus-lock-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:focus-lock-sharp */
+    case FocusLockSharp = 'keyline-icons:focus-lock-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:focus-lock-sharp-duotone */
+    case FocusLockSharpDuotone = 'keyline-icons:focus-lock-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:focus-lock-sharp-fill */
+    case FocusLockSharpFill = 'keyline-icons:focus-lock-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:focus-lock-sharp-two-tone */
+    case FocusLockSharpTwoTone = 'keyline-icons:focus-lock-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:focus-lock-two-tone */
+    case FocusLockTwoTone = 'keyline-icons:focus-lock-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:focus-sharp */
     case FocusSharp = 'keyline-icons:focus-sharp';
 
@@ -24516,6 +25764,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:folder-arrow-up-two-tone */
     case FolderArrowUpTwoTone = 'keyline-icons:folder-arrow-up-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:folder-ban */
+    case FolderBan = 'keyline-icons:folder-ban';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:folder-ban-duotone */
+    case FolderBanDuotone = 'keyline-icons:folder-ban-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:folder-ban-fill */
+    case FolderBanFill = 'keyline-icons:folder-ban-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:folder-ban-sharp */
+    case FolderBanSharp = 'keyline-icons:folder-ban-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:folder-ban-sharp-duotone */
+    case FolderBanSharpDuotone = 'keyline-icons:folder-ban-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:folder-ban-sharp-fill */
+    case FolderBanSharpFill = 'keyline-icons:folder-ban-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:folder-ban-sharp-two-tone */
+    case FolderBanSharpTwoTone = 'keyline-icons:folder-ban-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:folder-ban-two-tone */
+    case FolderBanTwoTone = 'keyline-icons:folder-ban-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:folder-check */
     case FolderCheck = 'keyline-icons:folder-check';
@@ -25953,6 +27225,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:ghost-two-tone */
     case GhostTwoTone = 'keyline-icons:ghost-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:gif */
+    case Gif = 'keyline-icons:gif';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:gif-duotone */
+    case GifDuotone = 'keyline-icons:gif-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:gif-fill */
+    case GifFill = 'keyline-icons:gif-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:gif-sharp */
+    case GifSharp = 'keyline-icons:gif-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:gif-sharp-duotone */
+    case GifSharpDuotone = 'keyline-icons:gif-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:gif-sharp-fill */
+    case GifSharpFill = 'keyline-icons:gif-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:gif-sharp-two-tone */
+    case GifSharpTwoTone = 'keyline-icons:gif-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:gif-two-tone */
+    case GifTwoTone = 'keyline-icons:gif-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:gift */
     case Gift = 'keyline-icons:gift';
@@ -27547,6 +28843,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-squares-plus-two-tone */
     case GridSquaresPlusTwoTone = 'keyline-icons:grid-squares-plus-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-squares-search */
+    case GridSquaresSearch = 'keyline-icons:grid-squares-search';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-squares-search-duotone */
+    case GridSquaresSearchDuotone = 'keyline-icons:grid-squares-search-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-squares-search-fill */
+    case GridSquaresSearchFill = 'keyline-icons:grid-squares-search-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-squares-search-sharp */
+    case GridSquaresSearchSharp = 'keyline-icons:grid-squares-search-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-squares-search-sharp-duotone */
+    case GridSquaresSearchSharpDuotone = 'keyline-icons:grid-squares-search-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-squares-search-sharp-fill */
+    case GridSquaresSearchSharpFill = 'keyline-icons:grid-squares-search-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-squares-search-sharp-two-tone */
+    case GridSquaresSearchSharpTwoTone = 'keyline-icons:grid-squares-search-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-squares-search-two-tone */
+    case GridSquaresSearchTwoTone = 'keyline-icons:grid-squares-search-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-squares-sharp */
     case GridSquaresSharp = 'keyline-icons:grid-squares-sharp';
 
@@ -27585,6 +28905,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-squares-x-two-tone */
     case GridSquaresXTwoTone = 'keyline-icons:grid-squares-x-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-warp */
+    case GridWarp = 'keyline-icons:grid-warp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-warp-duotone */
+    case GridWarpDuotone = 'keyline-icons:grid-warp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-warp-fill */
+    case GridWarpFill = 'keyline-icons:grid-warp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-warp-sharp */
+    case GridWarpSharp = 'keyline-icons:grid-warp-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-warp-sharp-duotone */
+    case GridWarpSharpDuotone = 'keyline-icons:grid-warp-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-warp-sharp-fill */
+    case GridWarpSharpFill = 'keyline-icons:grid-warp-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-warp-sharp-two-tone */
+    case GridWarpSharpTwoTone = 'keyline-icons:grid-warp-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grid-warp-two-tone */
+    case GridWarpTwoTone = 'keyline-icons:grid-warp-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:grill */
     case Grill = 'keyline-icons:grill';
@@ -28980,6 +30324,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:heart-crack-two-tone */
     case HeartCrackTwoTone = 'keyline-icons:heart-crack-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:heart-dollar-sign */
+    case HeartDollarSign = 'keyline-icons:heart-dollar-sign';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:heart-dollar-sign-duotone */
+    case HeartDollarSignDuotone = 'keyline-icons:heart-dollar-sign-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:heart-dollar-sign-fill */
+    case HeartDollarSignFill = 'keyline-icons:heart-dollar-sign-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:heart-dollar-sign-sharp */
+    case HeartDollarSignSharp = 'keyline-icons:heart-dollar-sign-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:heart-dollar-sign-sharp-duotone */
+    case HeartDollarSignSharpDuotone = 'keyline-icons:heart-dollar-sign-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:heart-dollar-sign-sharp-fill */
+    case HeartDollarSignSharpFill = 'keyline-icons:heart-dollar-sign-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:heart-dollar-sign-sharp-two-tone */
+    case HeartDollarSignSharpTwoTone = 'keyline-icons:heart-dollar-sign-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:heart-dollar-sign-two-tone */
+    case HeartDollarSignTwoTone = 'keyline-icons:heart-dollar-sign-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:heart-duotone */
     case HeartDuotone = 'keyline-icons:heart-duotone';
@@ -30847,6 +32215,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-arrow-up-two-tone */
     case ImageArrowUpTwoTone = 'keyline-icons:image-arrow-up-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-background */
+    case ImageBackground = 'keyline-icons:image-background';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-background-duotone */
+    case ImageBackgroundDuotone = 'keyline-icons:image-background-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-background-fill */
+    case ImageBackgroundFill = 'keyline-icons:image-background-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-background-sharp */
+    case ImageBackgroundSharp = 'keyline-icons:image-background-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-background-sharp-duotone */
+    case ImageBackgroundSharpDuotone = 'keyline-icons:image-background-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-background-sharp-fill */
+    case ImageBackgroundSharpFill = 'keyline-icons:image-background-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-background-sharp-two-tone */
+    case ImageBackgroundSharpTwoTone = 'keyline-icons:image-background-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-background-two-tone */
+    case ImageBackgroundTwoTone = 'keyline-icons:image-background-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-check */
     case ImageCheck = 'keyline-icons:image-check';
 
@@ -30873,6 +32265,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-duotone */
     case ImageDuotone = 'keyline-icons:image-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-extend */
+    case ImageExtend = 'keyline-icons:image-extend';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-extend-duotone */
+    case ImageExtendDuotone = 'keyline-icons:image-extend-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-extend-fill */
+    case ImageExtendFill = 'keyline-icons:image-extend-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-extend-sharp */
+    case ImageExtendSharp = 'keyline-icons:image-extend-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-extend-sharp-duotone */
+    case ImageExtendSharpDuotone = 'keyline-icons:image-extend-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-extend-sharp-fill */
+    case ImageExtendSharpFill = 'keyline-icons:image-extend-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-extend-sharp-two-tone */
+    case ImageExtendSharpTwoTone = 'keyline-icons:image-extend-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-extend-two-tone */
+    case ImageExtendTwoTone = 'keyline-icons:image-extend-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:image-fill */
     case ImageFill = 'keyline-icons:image-fill';
@@ -32091,6 +33507,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:language-two-tone */
     case LanguageTwoTone = 'keyline-icons:language-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:language-voice */
+    case LanguageVoice = 'keyline-icons:language-voice';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:language-voice-duotone */
+    case LanguageVoiceDuotone = 'keyline-icons:language-voice-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:language-voice-fill */
+    case LanguageVoiceFill = 'keyline-icons:language-voice-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:language-voice-sharp */
+    case LanguageVoiceSharp = 'keyline-icons:language-voice-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:language-voice-sharp-duotone */
+    case LanguageVoiceSharpDuotone = 'keyline-icons:language-voice-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:language-voice-sharp-fill */
+    case LanguageVoiceSharpFill = 'keyline-icons:language-voice-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:language-voice-sharp-two-tone */
+    case LanguageVoiceSharpTwoTone = 'keyline-icons:language-voice-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:language-voice-two-tone */
+    case LanguageVoiceTwoTone = 'keyline-icons:language-voice-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:laptop */
     case Laptop = 'keyline-icons:laptop';
@@ -37665,6 +39105,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:mosque-two-tone */
     case MosqueTwoTone = 'keyline-icons:mosque-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:motion-path */
+    case MotionPath = 'keyline-icons:motion-path';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:motion-path-duotone */
+    case MotionPathDuotone = 'keyline-icons:motion-path-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:motion-path-fill */
+    case MotionPathFill = 'keyline-icons:motion-path-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:motion-path-sharp */
+    case MotionPathSharp = 'keyline-icons:motion-path-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:motion-path-sharp-duotone */
+    case MotionPathSharpDuotone = 'keyline-icons:motion-path-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:motion-path-sharp-fill */
+    case MotionPathSharpFill = 'keyline-icons:motion-path-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:motion-path-sharp-two-tone */
+    case MotionPathSharpTwoTone = 'keyline-icons:motion-path-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:motion-path-two-tone */
+    case MotionPathTwoTone = 'keyline-icons:motion-path-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:mount */
     case Mount = 'keyline-icons:mount';
@@ -43282,6 +44746,150 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:reply-two-tone */
     case ReplyTwoTone = 'keyline-icons:reply-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-2k */
+    case Resolution_2k = 'keyline-icons:resolution-2k';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-2k-duotone */
+    case Resolution_2kDuotone = 'keyline-icons:resolution-2k-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-2k-fill */
+    case Resolution_2kFill = 'keyline-icons:resolution-2k-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-2k-sharp */
+    case Resolution_2kSharp = 'keyline-icons:resolution-2k-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-2k-sharp-duotone */
+    case Resolution_2kSharpDuotone = 'keyline-icons:resolution-2k-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-2k-sharp-fill */
+    case Resolution_2kSharpFill = 'keyline-icons:resolution-2k-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-2k-sharp-two-tone */
+    case Resolution_2kSharpTwoTone = 'keyline-icons:resolution-2k-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-2k-two-tone */
+    case Resolution_2kTwoTone = 'keyline-icons:resolution-2k-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-4k */
+    case Resolution_4k = 'keyline-icons:resolution-4k';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-4k-duotone */
+    case Resolution_4kDuotone = 'keyline-icons:resolution-4k-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-4k-fill */
+    case Resolution_4kFill = 'keyline-icons:resolution-4k-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-4k-sharp */
+    case Resolution_4kSharp = 'keyline-icons:resolution-4k-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-4k-sharp-duotone */
+    case Resolution_4kSharpDuotone = 'keyline-icons:resolution-4k-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-4k-sharp-fill */
+    case Resolution_4kSharpFill = 'keyline-icons:resolution-4k-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-4k-sharp-two-tone */
+    case Resolution_4kSharpTwoTone = 'keyline-icons:resolution-4k-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-4k-two-tone */
+    case Resolution_4kTwoTone = 'keyline-icons:resolution-4k-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-5k */
+    case Resolution_5k = 'keyline-icons:resolution-5k';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-5k-duotone */
+    case Resolution_5kDuotone = 'keyline-icons:resolution-5k-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-5k-fill */
+    case Resolution_5kFill = 'keyline-icons:resolution-5k-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-5k-sharp */
+    case Resolution_5kSharp = 'keyline-icons:resolution-5k-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-5k-sharp-duotone */
+    case Resolution_5kSharpDuotone = 'keyline-icons:resolution-5k-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-5k-sharp-fill */
+    case Resolution_5kSharpFill = 'keyline-icons:resolution-5k-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-5k-sharp-two-tone */
+    case Resolution_5kSharpTwoTone = 'keyline-icons:resolution-5k-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-5k-two-tone */
+    case Resolution_5kTwoTone = 'keyline-icons:resolution-5k-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-8k */
+    case Resolution_8k = 'keyline-icons:resolution-8k';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-8k-duotone */
+    case Resolution_8kDuotone = 'keyline-icons:resolution-8k-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-8k-fill */
+    case Resolution_8kFill = 'keyline-icons:resolution-8k-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-8k-sharp */
+    case Resolution_8kSharp = 'keyline-icons:resolution-8k-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-8k-sharp-duotone */
+    case Resolution_8kSharpDuotone = 'keyline-icons:resolution-8k-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-8k-sharp-fill */
+    case Resolution_8kSharpFill = 'keyline-icons:resolution-8k-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-8k-sharp-two-tone */
+    case Resolution_8kSharpTwoTone = 'keyline-icons:resolution-8k-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-8k-two-tone */
+    case Resolution_8kTwoTone = 'keyline-icons:resolution-8k-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-hd */
+    case ResolutionHd = 'keyline-icons:resolution-hd';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-hd-duotone */
+    case ResolutionHdDuotone = 'keyline-icons:resolution-hd-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-hd-fill */
+    case ResolutionHdFill = 'keyline-icons:resolution-hd-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-hd-sharp */
+    case ResolutionHdSharp = 'keyline-icons:resolution-hd-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-hd-sharp-duotone */
+    case ResolutionHdSharpDuotone = 'keyline-icons:resolution-hd-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-hd-sharp-fill */
+    case ResolutionHdSharpFill = 'keyline-icons:resolution-hd-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-hd-sharp-two-tone */
+    case ResolutionHdSharpTwoTone = 'keyline-icons:resolution-hd-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-hd-two-tone */
+    case ResolutionHdTwoTone = 'keyline-icons:resolution-hd-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-sd */
+    case ResolutionSd = 'keyline-icons:resolution-sd';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-sd-duotone */
+    case ResolutionSdDuotone = 'keyline-icons:resolution-sd-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-sd-fill */
+    case ResolutionSdFill = 'keyline-icons:resolution-sd-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-sd-sharp */
+    case ResolutionSdSharp = 'keyline-icons:resolution-sd-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-sd-sharp-duotone */
+    case ResolutionSdSharpDuotone = 'keyline-icons:resolution-sd-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-sd-sharp-fill */
+    case ResolutionSdSharpFill = 'keyline-icons:resolution-sd-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-sd-sharp-two-tone */
+    case ResolutionSdSharpTwoTone = 'keyline-icons:resolution-sd-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:resolution-sd-two-tone */
+    case ResolutionSdTwoTone = 'keyline-icons:resolution-sd-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:rewind */
     case Rewind = 'keyline-icons:rewind';
 
@@ -43524,6 +45132,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:rotate-ccw */
     case RotateCcw = 'keyline-icons:rotate-ccw';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:rotate-ccw-brush */
+    case RotateCcwBrush = 'keyline-icons:rotate-ccw-brush';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:rotate-ccw-brush-duotone */
+    case RotateCcwBrushDuotone = 'keyline-icons:rotate-ccw-brush-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:rotate-ccw-brush-fill */
+    case RotateCcwBrushFill = 'keyline-icons:rotate-ccw-brush-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:rotate-ccw-brush-sharp */
+    case RotateCcwBrushSharp = 'keyline-icons:rotate-ccw-brush-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:rotate-ccw-brush-sharp-duotone */
+    case RotateCcwBrushSharpDuotone = 'keyline-icons:rotate-ccw-brush-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:rotate-ccw-brush-sharp-fill */
+    case RotateCcwBrushSharpFill = 'keyline-icons:rotate-ccw-brush-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:rotate-ccw-brush-sharp-two-tone */
+    case RotateCcwBrushSharpTwoTone = 'keyline-icons:rotate-ccw-brush-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:rotate-ccw-brush-two-tone */
+    case RotateCcwBrushTwoTone = 'keyline-icons:rotate-ccw-brush-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:rotate-ccw-duotone */
     case RotateCcwDuotone = 'keyline-icons:rotate-ccw-duotone';
@@ -44418,6 +46050,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:scan-fill */
     case ScanFill = 'keyline-icons:scan-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:scan-flower */
+    case ScanFlower = 'keyline-icons:scan-flower';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:scan-flower-duotone */
+    case ScanFlowerDuotone = 'keyline-icons:scan-flower-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:scan-flower-fill */
+    case ScanFlowerFill = 'keyline-icons:scan-flower-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:scan-flower-sharp */
+    case ScanFlowerSharp = 'keyline-icons:scan-flower-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:scan-flower-sharp-duotone */
+    case ScanFlowerSharpDuotone = 'keyline-icons:scan-flower-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:scan-flower-sharp-fill */
+    case ScanFlowerSharpFill = 'keyline-icons:scan-flower-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:scan-flower-sharp-two-tone */
+    case ScanFlowerSharpTwoTone = 'keyline-icons:scan-flower-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:scan-flower-two-tone */
+    case ScanFlowerTwoTone = 'keyline-icons:scan-flower-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:scan-line */
     case ScanLine = 'keyline-icons:scan-line';
@@ -45633,6 +47289,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:settings-two-tone */
     case SettingsTwoTone = 'keyline-icons:settings-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:shader */
+    case Shader = 'keyline-icons:shader';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:shader-duotone */
+    case ShaderDuotone = 'keyline-icons:shader-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:shader-fill */
+    case ShaderFill = 'keyline-icons:shader-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:shader-sharp */
+    case ShaderSharp = 'keyline-icons:shader-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:shader-sharp-duotone */
+    case ShaderSharpDuotone = 'keyline-icons:shader-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:shader-sharp-fill */
+    case ShaderSharpFill = 'keyline-icons:shader-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:shader-sharp-two-tone */
+    case ShaderSharpTwoTone = 'keyline-icons:shader-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:shader-two-tone */
+    case ShaderTwoTone = 'keyline-icons:shader-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:shadows */
     case Shadows = 'keyline-icons:shadows';
@@ -49869,6 +51549,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:square-dashed-quarter-two-tone */
     case SquareDashedQuarterTwoTone = 'keyline-icons:square-dashed-quarter-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:square-dashed-record */
+    case SquareDashedRecord = 'keyline-icons:square-dashed-record';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:square-dashed-record-duotone */
+    case SquareDashedRecordDuotone = 'keyline-icons:square-dashed-record-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:square-dashed-record-fill */
+    case SquareDashedRecordFill = 'keyline-icons:square-dashed-record-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:square-dashed-record-sharp */
+    case SquareDashedRecordSharp = 'keyline-icons:square-dashed-record-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:square-dashed-record-sharp-duotone */
+    case SquareDashedRecordSharpDuotone = 'keyline-icons:square-dashed-record-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:square-dashed-record-sharp-fill */
+    case SquareDashedRecordSharpFill = 'keyline-icons:square-dashed-record-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:square-dashed-record-sharp-two-tone */
+    case SquareDashedRecordSharpTwoTone = 'keyline-icons:square-dashed-record-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:square-dashed-record-two-tone */
+    case SquareDashedRecordTwoTone = 'keyline-icons:square-dashed-record-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:square-dashed-sharp */
     case SquareDashedSharp = 'keyline-icons:square-dashed-sharp';
@@ -54850,6 +56554,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:thermometer-two-tone */
     case ThermometerTwoTone = 'keyline-icons:thermometer-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:thought-bubble */
+    case ThoughtBubble = 'keyline-icons:thought-bubble';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:thought-bubble-duotone */
+    case ThoughtBubbleDuotone = 'keyline-icons:thought-bubble-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:thought-bubble-fill */
+    case ThoughtBubbleFill = 'keyline-icons:thought-bubble-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:thought-bubble-sharp */
+    case ThoughtBubbleSharp = 'keyline-icons:thought-bubble-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:thought-bubble-sharp-duotone */
+    case ThoughtBubbleSharpDuotone = 'keyline-icons:thought-bubble-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:thought-bubble-sharp-fill */
+    case ThoughtBubbleSharpFill = 'keyline-icons:thought-bubble-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:thought-bubble-sharp-two-tone */
+    case ThoughtBubbleSharpTwoTone = 'keyline-icons:thought-bubble-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:thought-bubble-two-tone */
+    case ThoughtBubbleTwoTone = 'keyline-icons:thought-bubble-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:thumbs-down */
     case ThumbsDown = 'keyline-icons:thumbs-down';
 
@@ -56344,6 +58072,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:type-duotone */
     case TypeDuotone = 'keyline-icons:type-duotone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:type-fast */
+    case TypeFast = 'keyline-icons:type-fast';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:type-fast-duotone */
+    case TypeFastDuotone = 'keyline-icons:type-fast-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:type-fast-fill */
+    case TypeFastFill = 'keyline-icons:type-fast-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:type-fast-sharp */
+    case TypeFastSharp = 'keyline-icons:type-fast-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:type-fast-sharp-duotone */
+    case TypeFastSharpDuotone = 'keyline-icons:type-fast-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:type-fast-sharp-fill */
+    case TypeFastSharpFill = 'keyline-icons:type-fast-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:type-fast-sharp-two-tone */
+    case TypeFastSharpTwoTone = 'keyline-icons:type-fast-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:type-fast-two-tone */
+    case TypeFastTwoTone = 'keyline-icons:type-fast-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:type-fill */
     case TypeFill = 'keyline-icons:type-fill';
 
@@ -57163,6 +58915,30 @@ enum KeylineIcons: string
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-key-two-tone */
     case UserKeyTwoTone = 'keyline-icons:user-key-two-tone';
 
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-laptop */
+    case UserLaptop = 'keyline-icons:user-laptop';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-laptop-duotone */
+    case UserLaptopDuotone = 'keyline-icons:user-laptop-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-laptop-fill */
+    case UserLaptopFill = 'keyline-icons:user-laptop-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-laptop-sharp */
+    case UserLaptopSharp = 'keyline-icons:user-laptop-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-laptop-sharp-duotone */
+    case UserLaptopSharpDuotone = 'keyline-icons:user-laptop-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-laptop-sharp-fill */
+    case UserLaptopSharpFill = 'keyline-icons:user-laptop-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-laptop-sharp-two-tone */
+    case UserLaptopSharpTwoTone = 'keyline-icons:user-laptop-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-laptop-two-tone */
+    case UserLaptopTwoTone = 'keyline-icons:user-laptop-two-tone';
+
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-list */
     case UserList = 'keyline-icons:user-list';
 
@@ -57354,6 +59130,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-question-two-tone */
     case UserQuestionTwoTone = 'keyline-icons:user-question-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-scan */
+    case UserScan = 'keyline-icons:user-scan';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-scan-duotone */
+    case UserScanDuotone = 'keyline-icons:user-scan-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-scan-fill */
+    case UserScanFill = 'keyline-icons:user-scan-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-scan-sharp */
+    case UserScanSharp = 'keyline-icons:user-scan-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-scan-sharp-duotone */
+    case UserScanSharpDuotone = 'keyline-icons:user-scan-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-scan-sharp-fill */
+    case UserScanSharpFill = 'keyline-icons:user-scan-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-scan-sharp-two-tone */
+    case UserScanSharpTwoTone = 'keyline-icons:user-scan-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-scan-two-tone */
+    case UserScanTwoTone = 'keyline-icons:user-scan-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:user-search */
     case UserSearch = 'keyline-icons:user-search';
@@ -58425,6 +60225,30 @@ enum KeylineIcons: string
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:wand-two-tone */
     case WandTwoTone = 'keyline-icons:wand-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:wardrobe */
+    case Wardrobe = 'keyline-icons:wardrobe';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:wardrobe-duotone */
+    case WardrobeDuotone = 'keyline-icons:wardrobe-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:wardrobe-fill */
+    case WardrobeFill = 'keyline-icons:wardrobe-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:wardrobe-sharp */
+    case WardrobeSharp = 'keyline-icons:wardrobe-sharp';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:wardrobe-sharp-duotone */
+    case WardrobeSharpDuotone = 'keyline-icons:wardrobe-sharp-duotone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:wardrobe-sharp-fill */
+    case WardrobeSharpFill = 'keyline-icons:wardrobe-sharp-fill';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:wardrobe-sharp-two-tone */
+    case WardrobeSharpTwoTone = 'keyline-icons:wardrobe-sharp-two-tone';
+
+    /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:wardrobe-two-tone */
+    case WardrobeTwoTone = 'keyline-icons:wardrobe-two-tone';
 
     /** @see https://icones.js.org/collection/keyline-icons?icon=keyline-icons:warehouse */
     case Warehouse = 'keyline-icons:warehouse';
