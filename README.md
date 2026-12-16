@@ -47,7 +47,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `keyline-icons` |
-| Icons | 20,408 |
+| Icons | 21,168 |
 | Deprecated icons | 24 (hidden by Iconify, still rendered) |
 | Author | [Keyline Icons](https://github.com/keyline-icons/keyline-icons) |
 | License | [MIT](https://github.com/keyline-icons/keyline-icons/blob/main/LICENSE) (`MIT`) |
