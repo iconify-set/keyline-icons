@@ -15,6 +15,8 @@ composer require iconify-set/keyline-icons
 
 ## Usage
 
+This package ties in seamlessly with the [Laravel Iconify API](https://github.com/abetwothree/laravel-iconify-api) for rendering icons in a Laravel application. However, this package also works standalone for your personal use as needed.
+
 Each icon is a case of the string-backed `IconifySet\KeylineIcons` enum. The case value is the full Iconify icon name.
 
 ```php
@@ -47,7 +49,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `keyline-icons` |
-| Icons | 21,168 |
+| Icons | 21,616 |
 | Deprecated icons | 24 (hidden by Iconify, still rendered) |
 | Author | [Keyline Icons](https://github.com/keyline-icons/keyline-icons) |
 | License | [MIT](https://github.com/keyline-icons/keyline-icons/blob/main/LICENSE) (`MIT`) |
